@@ -18,4 +18,13 @@ public class MenuScript : MonoBehaviour
         settingsMenu.SetActive(false);
         mainMenu.SetActive(true);
     }
+    public void GoToMainMenuScene()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
+    }
+    public void GoToGameScene()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Prototype");
+    }
+
 }
