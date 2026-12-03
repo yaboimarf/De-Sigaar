@@ -24,7 +24,11 @@ public class MenuScript : MonoBehaviour
     }
     public void GoToGameScene()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("Prototype");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Prototype1");
+    }
+    public void Quit()
+    {
+        Application.Quit();
     }
 
 }
