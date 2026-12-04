@@ -1,16 +1,28 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
+using UnityEngine.Rendering;
+
 
 public class SettingsScript : MonoBehaviour
 {
-    public Slider slider;
-    void Start()
+    public TMP_Text VolumeProcent;
+    public AudioSource audioSource;
+    public void VolumeUp()
     {
-        slider.value = AudioListener.volume;
-        slider.onValueChanged.AddListener(SetVolume);
+        audioSource.volume += 0.1f;
+        audioSource.volume = Mathf.Clamp01(audioSource.volume);
+        VolumeText();
     }
-    public void SetVolume(float value)
+    public void VolumeDown()
     {
-        AudioListener.volume = value;
+        audioSource.volume -= 0.1f;
+        audioSource.volume = Mathf.Clamp01(audioSource.volume);
+        VolumeText();
+    }
+    public void VolumeText()
+    {
+        int percentage = Mathf.RoundToInt(audioSource.volume * 100);
+        VolumeProcent.text = percentage + "%";
     }
 }
