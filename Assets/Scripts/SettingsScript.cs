@@ -10,13 +10,13 @@ public class SettingsScript : MonoBehaviour
     public AudioSource audioSource;
     public void VolumeUp()
     {
-        audioSource.volume += 0.1f;
+        audioSource.volume += 0.05f;
         audioSource.volume = Mathf.Clamp01(audioSource.volume);
         VolumeText();
     }
     public void VolumeDown()
     {
-        audioSource.volume -= 0.1f;
+        audioSource.volume -= 0.05f;
         audioSource.volume = Mathf.Clamp01(audioSource.volume);
         VolumeText();
     }
