@@ -623,7 +623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6800590507659235408, guid: 955a5c369f709354e8d27d5dd02d59e7, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7394486693796829485, guid: 955a5c369f709354e8d27d5dd02d59e7, type: 3}
       propertyPath: m_Name
@@ -1770,6 +1770,7 @@ GameObject:
   - component: {fileID: 1986312349}
   - component: {fileID: 1986312348}
   - component: {fileID: 1986312347}
+  - component: {fileID: 1986312354}
   m_Layer: 0
   m_Name: Cylinder (2)
   m_TagString: Untagged
@@ -1805,8 +1806,8 @@ HingeJoint:
   m_ExtendedLimits: 0
   m_UseAcceleration: 0
   m_Limits:
-    min: 180
-    max: 270
+    min: -180
+    max: -90
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -2067,6 +2068,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1986312354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986312346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8c58effc79156e4f90573cfdcea2531, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Key
+  Key2: {fileID: 1986312346}
+  PuzzleComplete: 0
 --- !u!1001 &3048960497126654395
 PrefabInstance:
   m_ObjectHideFlags: 0
