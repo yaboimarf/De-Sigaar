@@ -623,7 +623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6800590507659235408, guid: 955a5c369f709354e8d27d5dd02d59e7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7394486693796829485, guid: 955a5c369f709354e8d27d5dd02d59e7, type: 3}
       propertyPath: m_Name
@@ -810,7 +810,6 @@ GameObject:
   - component: {fileID: 1167801992}
   - component: {fileID: 1167801991}
   - component: {fileID: 1167801990}
-  - component: {fileID: 1167801996}
   m_Layer: 0
   m_Name: Cylinder (1)
   m_TagString: Crowbar
@@ -1069,21 +1068,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1167801996
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1167801989}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b963bdbcf027431419dc75255aaf8637, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KeyRotate
-  hovertest: {fileID: 764594512}
-  GameObject: {fileID: 1167801989}
-  hingeJointActive: 0
 --- !u!1 &1455763139 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5468799765888589045, guid: 264c828f3a1652741a16c9e420633d10, type: 3}
@@ -1792,7 +1776,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!59 &1986312347
 HingeJoint:
   m_ObjectHideFlags: 0
@@ -2154,6 +2138,7 @@ GameObject:
   - component: {fileID: 4144038713526658997}
   - component: {fileID: 8553025687385384695}
   - component: {fileID: 764594512}
+  - component: {fileID: 8608573222237425090}
   m_Layer: 0
   m_Name: basic socket
   m_TagString: Crowbar
@@ -2510,6 +2495,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 8608573222237425090}
+        m_TargetAssemblyTypeName: KeyRotate, Assembly-CSharp
+        m_MethodName: HotSwap
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
       m_Calls:
@@ -2587,6 +2584,21 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8608573222237425090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3196987309238497468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b963bdbcf027431419dc75255aaf8637, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeyRotate
+  socket: {fileID: 3196987309238497468}
+  key: {fileID: 1167801989}
+  rotatingKey: {fileID: 1986312346}
 --- !u!1 &8662257210536869960
 GameObject:
   m_ObjectHideFlags: 0
