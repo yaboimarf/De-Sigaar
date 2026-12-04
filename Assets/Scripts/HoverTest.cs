@@ -16,7 +16,7 @@ public class HoverTest : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(this.GetComponent<SphereCollider>().enabled == false && hasRightItem)
+        if(this.GetComponent<Collider>().enabled == false && hasRightItem)
         {
             sendSignal = true;
         }
@@ -27,12 +27,12 @@ public class HoverTest : MonoBehaviour
     }   
     public void ColliderOff()
     {
-        this.GetComponent<SphereCollider>().enabled = false;
+        this.GetComponent<Collider>().enabled = false;
         
     }
     public void ColliderOn()
     {
-        this.GetComponent<SphereCollider>().enabled = true;
+        this.GetComponent<Collider>().enabled = true;
         hasRightItem = false;
     }
     public void OnTriggerEnter(Collider other)
