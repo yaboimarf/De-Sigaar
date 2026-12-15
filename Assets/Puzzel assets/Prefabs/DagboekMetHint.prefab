@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 94cf99fd792344e4b92fa9ce9f878c8f, type: 2}
+    - target: {fileID: 263769054830815863, guid: 265b9a49000a4184dac76f5d09c9366d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 265b9a49000a4184dac76f5d09c9366d, type: 3}
       propertyPath: m_Name
       value: DagboekMetHint
@@ -60,6 +64,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 94cf99fd792344e4b92fa9ce9f878c8f, type: 2}
+    - target: {fileID: 3739938926138817410, guid: 265b9a49000a4184dac76f5d09c9366d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

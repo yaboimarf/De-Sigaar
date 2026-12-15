@@ -56,6 +56,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ScatteredCigars
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cd41799b7edf3d643a537522fb7cfdcd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

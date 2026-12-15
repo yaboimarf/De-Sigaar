@@ -48,10 +48,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7882484699185131066, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 5df40c831097d2e4a99797886638da83, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cccd18516eb62c749b107c54a677e97a, type: 2}
+    - target: {fileID: -7048174884798038123, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5106852390967020974, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2439280344263359400, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -530370873048426052, guid: 5df40c831097d2e4a99797886638da83, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -68,6 +84,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CombinationLock
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3189249643552235566, guid: 5df40c831097d2e4a99797886638da83, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -76,6 +96,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cccd18516eb62c749b107c54a677e97a, type: 2}
+    - target: {fileID: 5445432147938293314, guid: 5df40c831097d2e4a99797886638da83, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

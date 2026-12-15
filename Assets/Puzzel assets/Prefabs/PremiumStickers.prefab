@@ -48,6 +48,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8539263908100525543, guid: 23333f8a48219794fbfaa600b8156ed8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6647177169769066561, guid: 23333f8a48219794fbfaa600b8156ed8, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 23333f8a48219794fbfaa600b8156ed8, type: 3}
       propertyPath: m_Name
       value: PremiumStickers

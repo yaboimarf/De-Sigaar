@@ -56,13 +56,33 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 3cd1e17a28b889b47a5f801730758824, type: 2}
+    - target: {fileID: -2847890548948725738, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -2524455905866700070, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 3cd1e17a28b889b47a5f801730758824, type: 2}
+    - target: {fileID: -2379491138512437375, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -1022934116165443567, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -54199781204824482, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
       propertyPath: m_Name
       value: PaintingJigsawPieces
+      objectReference: {fileID: 0}
+    - target: {fileID: 2717988734700086436, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2909973566240237143, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -72,6 +92,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 3cd1e17a28b889b47a5f801730758824, type: 2}
+    - target: {fileID: 5933237153828710850, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8432855279123394913, guid: a03447f71bf6f614c879f80a973a8a19, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
