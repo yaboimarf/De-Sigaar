@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 4f642e417a1d7a343be7e664accbdf8f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.8468709
+      value: 1.1531291
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4f642e417a1d7a343be7e664accbdf8f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -55,6 +55,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 4f642e417a1d7a343be7e664accbdf8f, type: 3}
       propertyPath: m_Name
       value: WallNormal
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4f642e417a1d7a343be7e664accbdf8f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
