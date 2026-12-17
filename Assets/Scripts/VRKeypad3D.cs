@@ -10,6 +10,10 @@ public class VRKeypad3D : MonoBehaviour
 
     private string enteredPin = "";
 
+    public GameObject DoorOpen;
+    public GameObject DoorClosed;
+
+
     public Material Correct;
     public Material Wrong; 
     public Renderer KeypadRenderer;
@@ -42,6 +46,8 @@ public class VRKeypad3D : MonoBehaviour
         {
             Debug.Log("Correct PIN!");
             KeypadRenderer.material = Correct;
+            DoorOpen.SetActive(true);
+            DoorClosed.SetActive(false);
         }
         else
         {
