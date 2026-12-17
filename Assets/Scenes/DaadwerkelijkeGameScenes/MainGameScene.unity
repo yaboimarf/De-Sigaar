@@ -4517,6 +4517,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2275142997254533764, guid: 9bd8dd5deaaea3741a3e0c515579f9a1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4572,8 +4576,8 @@ HingeJoint:
   m_ExtendedLimits: 0
   m_UseAcceleration: 0
   m_Limits:
-    min: 270.55148
-    max: 367.22238
+    min: -90.62872
+    max: 2.1698964
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -7501,6 +7505,10 @@ PrefabInstance:
       propertyPath: key
       value: 
       objectReference: {fileID: 1734210215}
+    - target: {fileID: 2447117472081574524, guid: 82e4681ddaf749c409e28aab1bb76db8, type: 3}
+      propertyPath: rotatingKey
+      value: 
+      objectReference: {fileID: 886253466}
     - target: {fileID: 4508478587826841207, guid: 82e4681ddaf749c409e28aab1bb76db8, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08185546
