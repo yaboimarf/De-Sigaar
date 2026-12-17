@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class Lock : MonoBehaviour
 {
@@ -15,6 +16,8 @@ public class Lock : MonoBehaviour
     public GameObject key2;
     public GameObject key3;
     public bool puzzleSolved;
+    public GameObject GlassClock;
+    public GameObject CombiLock;
 
     public void RotateObject1()
     {
@@ -76,6 +79,16 @@ public class Lock : MonoBehaviour
         if (correct1 && correct2 && correct3)
         {
             puzzleSolved = true;
+        }
+        Glass();
+    }
+
+    public void Glass()
+    {
+        if (puzzleSolved)
+        {
+            GlassClock.GetComponent<XRGrabInteractable>().enabled = true;
+            CombiLock.SetActive(false);
         }
     }
 }
