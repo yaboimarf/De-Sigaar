@@ -108,14 +108,14 @@ public class Puzzle1Answered : MonoBehaviour
         if (puzzle1Correct == true)
         {
             puzzle1Answered = true;
-            puzzle1Obstacle.gameObject.SetActive(false);
+            puzzle1Obstacle.gameObject.SetActive(true);
         }
         else
         {
             if(testing == true)
             {
                 puzzle1Answered = false;
-                puzzle1Obstacle.gameObject.SetActive(true);
+                puzzle1Obstacle.gameObject.SetActive(false);
             }
         }
     }
