@@ -23,6 +23,9 @@ TagManager:
   - Puzzle 3.4
   - Puzzle 3.5
   - Puzzle 3.6
+  - Final Puzzle 1
+  - Final Puzzle 2
+  - Final Puzzle 3
   layers:
   - Default
   - TransparentFX
