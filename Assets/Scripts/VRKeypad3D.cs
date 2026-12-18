@@ -12,6 +12,7 @@ public class VRKeypad3D : MonoBehaviour
 
     public GameObject DoorOpen;
     public GameObject DoorClosed;
+    public GameObject FinalSockets;
 
 
     public Material Correct;
@@ -48,6 +49,7 @@ public class VRKeypad3D : MonoBehaviour
             KeypadRenderer.material = Correct;
             DoorOpen.SetActive(true);
             DoorClosed.SetActive(false);
+            FinalSockets.SetActive(true);
         }
         else
         {
