@@ -17,6 +17,12 @@ TagManager:
   - Puzzle 1.5
   - Puzzle 1.4
   - Crowbar
+  - Puzzle 3.1
+  - Puzzle 3.2
+  - Puzzle 3.3
+  - Puzzle 3.4
+  - Puzzle 3.5
+  - Puzzle 3.6
   layers:
   - Default
   - TransparentFX
