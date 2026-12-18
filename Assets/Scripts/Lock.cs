@@ -18,6 +18,7 @@ public class Lock : MonoBehaviour
     public bool puzzleSolved;
     public GameObject GlassClock;
     public GameObject CombiLock;
+    public GameObject text;
 
     public void RotateObject1()
     {
@@ -88,6 +89,7 @@ public class Lock : MonoBehaviour
         if (puzzleSolved)
         {
             GlassClock.GetComponent<XRGrabInteractable>().enabled = true;
+            text.SetActive(true);
             CombiLock.SetActive(false);
         }
     }
